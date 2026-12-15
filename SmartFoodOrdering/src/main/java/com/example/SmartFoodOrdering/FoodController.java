@@ -11,11 +11,14 @@ public class FoodController {
    private FoodService defaultFoodService;
 
     @Autowired
-//    @Qualifier("nonvegFoodService")
+    @Qualifier("nonVegFoodService")
     private FoodService nonVegFoodService;
+
     @Autowired
     @Qualifier("vegFoodService")
     private FoodService VegFoodService;
+
+
 
     @Autowired
     private FoodRecommendationService recommendationService;

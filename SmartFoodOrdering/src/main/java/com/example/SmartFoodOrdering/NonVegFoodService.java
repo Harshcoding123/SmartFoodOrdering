@@ -6,7 +6,7 @@ import org.springframework.stereotype.Component;
 
 
 @Component
-
+@Primary
 @Lazy
 public class NonVegFoodService implements FoodService {
 

@@ -10,7 +10,8 @@ public class FoodRecommendationService {
 
     FoodService FoodService;
 
-    public void setFoodservice( @Qualifier("VegFoodService") FoodService FoodService){
+    @Autowired
+    public void setFoodservice( @Qualifier("vegFoodService") FoodService FoodService){
         this.FoodService= FoodService;
 
     }
